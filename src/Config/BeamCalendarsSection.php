@@ -20,7 +20,7 @@ use Splicewire\Beam\Config\ConfigSection;
  * registries whose storage IS this config — `action-handlers`, `event-kinds`, `renderers` and `channels` —
  * so each carries `#[MapValues(...)]` and its coverage must hold for a POPULATED map, not only the shipped seed.
  */
-#[ConfigRoot(root: 'beam.calendars', title: 'Beam calendars')]
+#[ConfigRoot(root: 'beam.calendars', title: 'Beam calendars', description: 'How calendars, their events and recurring series work here: the models behind them, the actions and kinds of event they allow, the export formats offered, and where their routes mount.')]
 class BeamCalendarsSection extends ConfigSection
 {
     public function __construct(
