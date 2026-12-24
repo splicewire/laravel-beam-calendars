@@ -48,6 +48,5 @@ class BeamCalendarsSection extends ConfigSection
         public BeamCalendarsResourcesConfig $resources,
         #[Title('Default horizon days'), Description('How far the projection expands an unbounded recurrence rule when the caller names no horizon. Ships at 90 days.'), ConfigKey]
         public int $default_horizon_days,
-    ) {
-    }
+    ) {}
 }

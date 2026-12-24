@@ -18,6 +18,5 @@ class BeamCalendarsChannelConfig extends Data
     public function __construct(
         #[Title('Label'), Description('Human-readable name for the lane, shown where a channel is presented. The lane id is the map key; this is its display label.'), ConfigKey]
         public string $label,
-    ) {
-    }
+    ) {}
 }

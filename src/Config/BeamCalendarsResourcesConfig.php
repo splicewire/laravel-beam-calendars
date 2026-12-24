@@ -20,6 +20,5 @@ class BeamCalendarsResourcesConfig extends Data
         public string $group_prefix,
         #[Title('Middleware'), Description('Middleware applied to the mounted resource routes. Empty inherits the middleware of the host route group that mounts them; list middleware names to add them.'), ConfigKey, ArrayItems('string')]
         public array $middleware,
-    ) {
-    }
+    ) {}
 }

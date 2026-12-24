@@ -25,6 +25,5 @@ class BeamCalendarsModelsConfig extends Data
         public string $series,
         #[Title('Firing model'), Description('Class-string of the Eloquent model for a series firing (the record that a due series produced an occurrence). Override to a `Models\CalendarFiring` subclass.'), ConfigKey]
         public string $firing,
-    ) {
-    }
+    ) {}
 }
